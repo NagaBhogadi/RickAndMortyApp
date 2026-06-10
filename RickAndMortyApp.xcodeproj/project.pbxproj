@@ -30,10 +30,11 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		9A8E7BE02FCA06600076394C /* Exceptions for "RickAndMortyApp" folder in "RickAndMortyApp" target */ = {
+		9A8E7BF62FCA11D10076394C /* Exceptions for "RickAndMortyApp" folder in "RickAndMortyApp" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
+				View/Info.plist,
 			);
 			target = 9A8E7BB72FCA065F0076394C /* RickAndMortyApp */;
 		};
@@ -43,7 +44,7 @@
 		9A8E7BBA2FCA065F0076394C /* RickAndMortyApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				9A8E7BE02FCA06600076394C /* Exceptions for "RickAndMortyApp" folder in "RickAndMortyApp" target */,
+				9A8E7BF62FCA11D10076394C /* Exceptions for "RickAndMortyApp" folder in "RickAndMortyApp" target */,
 			);
 			path = RickAndMortyApp;
 			sourceTree = "<group>";
@@ -291,6 +292,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = RickAndMortyApp/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -322,6 +324,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = RickAndMortyApp/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
